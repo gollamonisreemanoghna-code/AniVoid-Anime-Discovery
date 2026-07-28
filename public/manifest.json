@@ -1,0 +1,22 @@
+{
+  "short_name": "AniVoid",
+  "name": "AniVoid - Premium Anime Universe & Tracker",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=192&h=192&q=80",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=512&h=512&q=80",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#8b5cf6",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Discover anime, track binge schedules, explore D3 genre clusters, and stream trailers offline or online."
+}
