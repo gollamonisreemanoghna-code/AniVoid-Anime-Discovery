@@ -15,6 +15,7 @@ import { RecentlyViewedSection } from './components/RecentlyViewedSection';
 import { WallpaperGallery } from './components/WallpaperGallery';
 import { MusicExplorer } from './components/MusicExplorer';
 import { CharacterComparison } from './components/CharacterComparison';
+import { SmartBingePlanner } from './components/SmartBingePlanner';
 
 import { AnimeDetailModal } from './components/AnimeDetailModal';
 import { CharacterModal } from './components/CharacterModal';
@@ -720,6 +721,9 @@ export default function App() {
 
         {/* WATCHLIST VIEW */}
         {activeTab === 'watchlist' && <WatchlistView />}
+
+        {/* BINGE PLANNER VIEW */}
+        {activeTab === 'binge_planner' && <SmartBingePlanner />}
 
         {/* PROFILE VIEW */}
         {activeTab === 'profile' && <UserProfileView />}

@@ -97,8 +97,10 @@ interface AppState {
     avatar: string;
     bio: string;
     favoriteGenres: string[];
+    favoriteAnime: string[];
+    favoriteCharacter?: string;
   };
-  updateUserProfile: (profile: Partial<{ username: string; avatar: string; bio: string; favoriteGenres: string[] }>) => void;
+  updateUserProfile: (profile: Partial<{ username: string; avatar: string; bio: string; favoriteGenres: string[]; favoriteAnime: string[]; favoriteCharacter?: string }>) => void;
 
   // Smart Binge Planner
   bingePreferences: BingePreferences;
@@ -323,6 +325,8 @@ export const useStore = create<AppState>()(
         avatar: '',
         bio: '',
         favoriteGenres: [],
+        favoriteAnime: [],
+        favoriteCharacter: '',
       },
       updateUserProfile: (profile) =>
         set((state) => ({
